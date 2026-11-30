@@ -1,0 +1,9 @@
+mediapipe==0.10.32
+opencv-contrib-python==5.0.0.93
+numpy==2.5.3
+onnxruntime==1.29.0
+scikit-learn==1.9.1
+pandas==3.0.5
+pyarrow==26.0.1
+pillow==12.3.0
+scipy==1.18.1
